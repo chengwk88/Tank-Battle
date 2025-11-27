@@ -1,0 +1,5 @@
+{
+  "name": "Battle City Remake",
+  "description": "A faithful 1:1 recreation of the classic NES Tank 1990 game using React and Canvas.",
+  "requestFramePermissions": []
+}
